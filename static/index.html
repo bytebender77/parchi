@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parchi: WhatsApp orders, read and checked</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 2h20v28l-4-3-3 3-3-3-3 3-3-3-4 3z' fill='%23243fa8'/%3E%3Cpath d='M11 10h10M11 15h10M11 20h6' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#inbox">Parchi</a>
+  <nav aria-label="Main">
+    <a href="#inbox">Inbox</a><a href="#orders">Orders</a><a href="#stock">Stock</a><a href="#shops">Shops</a>
+  </nav>
+  <button class="plain" id="rules" aria-expanded="false" aria-controls="rulebox">Settings</button>
+  <div id="rulebox" hidden></div>
+</header>
+<main id="page"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

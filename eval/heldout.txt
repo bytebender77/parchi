@@ -1,0 +1,50 @@
+new | Bhai goodday kaju wala 2 peti, monaco 1 peti | GDC10:144 MON10:72
+regular | meggi 3 peti aur surf 1 darjan | MAG70:288 SUR1K:12
+new | लक्स साबुन एक पेटी और विम बार दो पेटी | LUX100:72 VIM10:192
+new | चीनी 2 बोरी | SUGL:100
+new | tata chai 5 packet | TTP250:5
+new | colgate 200 gram 1 peti colgate 100 gram 2 peti | COL200:36 COL100:144
+new | yippee 1 carton + maggi 140g 1 carton | YIP65:96 MAG140:48
+new | bhaiya parle ji 5 rupay wali 10 peti bhijwa do | PAR5:1440
+regular | parle g 3 peti maggi 2 peti namak 1 bori | PAR5:432 MAG70:192 TSA1K:25
+new | aata 10kg wala 6 packet chahiye | AAT10:6
+new | surf excel half kg 1 peti | SUR500:24
+new | nariyal tel 100ml do darjan | PCO100:24
+new | tel 2 peti | ?
+new | sarson ka tel 2 peti | FMO1:24
+new | lifeboy 1 peti detol 1 peti lux 1 peti | LIF100:72 DET75:72 LUX100:72
+new | Horlicks 6 bottle bhejna aur vim 1 peti | x VIM10:96
+new | rate batao fortune soya oil ka | rate
+new | 12500 rupaye NEFT kar diya hai kal | pay=12500
+new | balance kitna hai bhaiya | balance
+new | 1 peti maggi toota hua nikla, wapas lena | trouble
+regular | wahi order repeat kar do bas maggi mat bhejna | repeat -MAG70
+regular | pichla wala order bhej do aur 1 peti vim bhi | repeat VIM10:96
+new | everest haldi 2 peti mirch 1 peti | EVH100:160 EVM100:80
+new | kurkura 3 petti lays 3 petti haldiram 10 packet | KUR10:360 LAY10:360 HAL200:10
+new | Kindly deliver 10 bottles of mustard oil and 20 packets of tata salt tomorrow | FMO1:10 TSA1K:20
+new | shampoo sachet 2 box | CLP1:1920
+new | chai patti 10 packet | ?
+new | ghari detergent 1 peti, wheel 1 peti | GHD1K:12 WHL1K:12
+new | paanch peti rin bar aur paanch peti vim bar | RIN10:500 VIM10:480
+regular | surf 20 | SUR1K:20
+regular | lux 3 | LUX100:36
+new | biscuit 5 peti | ?
+new | britannia good day butter 4 peti kal subah tak | GDB10:288
+new | maggi 280 gm wala 1 peti, 140 gm wala 2 peti | MAG280:24 MAG140:96
+new | मैगी 70 ग्राम 2 पेटी, पारले जी 10 वाला 3 पेटी | MAG70:192 PAR10:216
+new | mujhe 50 kilo chini aur 10 kilo wala aata 3 bori | SUGL:50 AAT10:9
+new | parachute chota 2 darjan bada 1 darjan | PCO100:24 PCO200:12
+new | dhai sau packet parle g 5 wala | PAR5:250
+new | red label 1 peti; tata tea premium 1 peti; tata salt 4 bori | RED250:40 TTP250:40 TSA1K:100
+new | maggi ka peti kitne ka hai | rate
+new | order nahi chahiye aaj | none
+new | mariegold 1 ctn, monaco 1 ctn, parle-g 10rs 2 ctn | MAR10:72 MON10:72 PAR10:144
+regular | bhaiya 4 peti maggi 6 peti parle g jaldi bhejo dukan khali hai | MAG70:384 PAR5:864
+new | colgate ki jagah dettol 1 peti kar dena | -COL100 DET75:72
+new | Surf 1kg 15 pc / rin 50 pc / vim 50 pc | SUR1K:15 RIN10:50 VIM10:50
+new | bournvita 1 peti | x
+new | ek peti clinic plus, ek peti lux, aadha peti dettol | CLP1:960 LUX100:72 DET75:36
+new | hello bhaiya kaise ho | none
+new | 3 peti yipee noodles | YIP65:288
+new | soyabean oil 5 litre | FSO1:5

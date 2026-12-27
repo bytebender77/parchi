@@ -1,0 +1,30 @@
+
+dev: 40 messages
+  Parchi                           fully right 40/40   lines right 44/44   silent mistakes  0
+  Parchi without order history     fully right 34/40   lines right 37/44   silent mistakes  0
+  Simple closest-name matching     fully right  4/40   lines right 14/44   silent mistakes 31
+
+heldout: 50 messages
+  Parchi                           fully right 50/50   lines right 66/66   silent mistakes  0
+  Parchi without order history     fully right 45/50   lines right 58/66   silent mistakes  0
+  Simple closest-name matching     fully right  9/50   lines right 19/66   silent mistakes 36
+
+heldout2: 30 messages
+  asked   'आशीर्वाद आटा 5 किलो 3 पैकेट और फॉर्च्यून सरसों तेल 1 पेटी'
+      want AAT5:3 FMO1:12
+      got  ok/None AAT5 3.0 piece «आशीर्वाद आटा 5 किलो 3 पैकेट»; ask/which FMO1 1.0 case «फॉर्च्यून सरसों तेल 1 पेटी» {}
+  asked   'mirchi powder 20 packet, haldi powder 20 packet'
+      want EVM100:20 EVH100:20
+      got  ask/how_many EVM100 None None «mirchi»; ask/which None 20.0 piece «powder 20 packet»; ask/how_many EVH100 None None «haldi»; ask/which None 20.0 piece «powder 20 packet» {}
+  asked   'ek ek peti maggi chota aur yippee'
+      want MAG70:96 YIP65:96
+      got  ok/None MAG70 1 case «ek ek peti maggi chota»; ask/how_many YIP65 None None «yippee» {}
+  asked   'marie biscuit 2 peti, monako 2 peti'
+      want MAR10:144 MON10:144
+      got  ok/None MAR10 2.0 case «marie biscuit 2 peti»; ask/which None 2.0 case «monako 2 peti» {}
+  asked   'kuch nahi chahiye bhai'
+      want none
+      got   {'removed': [(['FMO1'], 'kuch nahi')]}
+  Parchi                           fully right 25/30   lines right 30/35   silent mistakes  0
+  Parchi without order history     fully right 24/30   lines right 29/35   silent mistakes  0
+  Simple closest-name matching     fully right  5/30   lines right 11/35   silent mistakes 23

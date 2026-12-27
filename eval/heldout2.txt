@@ -1,0 +1,30 @@
+new | आशीर्वाद आटा 5 किलो 3 पैकेट और फॉर्च्यून सरसों तेल 1 पेटी | AAT5:3 FMO1:12
+new | bhai saab vim bar 200 piece rin bar 100 piece bhej dijiyega | VIM10:200 RIN10:100
+regular | bhaiya lux 2 darjan, namak 2 bori, surf 6 packet aaj shaam tak | LUX100:24 TSA1K:50 SUR1K:6
+new | dabur honey 10 bottle | x
+new | colgate chota 1 peti bada 1 peti | COL100:72 COL200:36
+new | 3500 upi se bhej diya hu dekh lena | pay=3500
+regular | last time wala order fir se bhej do | repeat
+new | soya tel 1 peti sarso tel 2 peti | FSO1:12 FMO1:24
+new | parle g 5rs 3 ctn, 10rs 1 ctn | PAR5:432 PAR10:72
+new | lays 10 wala 2 peti aur kurkure 2 peti | LAY10:240 KUR10:240
+new | tata namak khatam ho gaya hai 3 bori bhejo | TSA1K:75
+new | kya aapke paas maggi hai? | none
+new | Need 1 case Lux, 1 case Dettol soap, 6 pcs Colgate 200g | LUX100:72 DET75:72 COL200:6
+new | good day 2 peti butter wala | GDB10:144
+new | wheel nahi chahiye ghadi bhej do 2 peti | -WHL1K GHD1K:24
+new | surf 1 kg 10, surf 500 gm 20 packet | ? SUR500:20
+new | mirchi powder 20 packet, haldi powder 20 packet | EVM100:20 EVH100:20
+new | sugar 2 bag | SUGL:100
+new | mera hisab bhej do | balance
+regular | parle g 2 peti kam aaya tha | trouble
+new | teen darjan parachute 200 ml | PCO200:36
+new | haldiram ka namkeen 15 packet | HAL200:15
+new | ek ek peti maggi chota aur yippee | MAG70:96 YIP65:96
+new | marie biscuit 2 peti, monako 2 peti | MAR10:144 MON10:144
+new | redlabel chai 2 peti ka kya bhav hai | rate
+new | please add 5 packets of red label tea and 5 packets of tata tea | RED250:5 TTP250:5
+new | ashirvad aata 10 kilo wali 2 bori | AAT10:6
+new | maggi 1 peti kal aur vim 1 peti parso | ? VIM10:96
+new | clinic plas 2 dabba | ?
+new | kuch nahi chahiye bhai | none

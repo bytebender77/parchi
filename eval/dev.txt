@@ -1,0 +1,40 @@
+regular | Bhaiya 2 peti maggi, 5 petti parle-g aur 10 pkt surf excel 1kg kal tak bhej do | MAG70:192 PAR5:720 SUR1K:10
+regular | तीन पेटी मैगी और दस पैकेट टाटा नमक भेज दो | MAG70:288 TSA1K:10
+new | तीन पेटी मैगी और दस पैकेट टाटा नमक भेज दो | ? TSA1K:10
+new | 2 peti maggi 5 peti rin 3 darjan lux bhej do | ? RIN10:500 LUX100:36
+new | maggi 70 2 peti surf 500 gm 10 pkt | MAG70:192 SUR500:10
+regular | maggi, vim aur rin 2-2 peti | MAG70:192 VIM10:192 RIN10:200
+new | 5000 gpay kar diya. maggi ka rate kya hai? | pay=5000 rate
+regular | pichli baar wala hi bhej do par surf mat bhejna | repeat -SUR1K
+new | surf ki jagah rin 2 peti bhej do | -SUR1K RIN10:200
+regular | maggi 2 ki jagah 3 peti kar do | MAG70:288
+new | chini 1 bori, sarso tel 10 litre | SUGL:50 FMO1:10
+new | chini 25 kg aur ashirwad aata 5kg 4 bag | SUGL:25 AAT5:24
+new | good day 3 peti | ?
+new | pepsi 2 peti bhejna | x
+new | kal wala saman me 3 packet surf nahi aaya | trouble
+new | parle g 10 wala do peti bhej do | PAR10:144
+regular | maggi 5 | MAG70:480
+new | sarf eksel 1 kilo wala 6 pic | SUR1K:6
+new | need 2 cartons of colgate 100g and 1 case lifebuoy soap by monday | COL100:144 LIF100:72
+new | kitna baki hai mera | balance
+new | dedh peti maggi chhota wala | MAG70:144
+new | 2-3 peti vim bhej dena | ?
+new | bhaiya jaldi bhejna customer khade hai | none
+new | namak 2 bori, haldi 1 darjan, mirchi 1 darjan | TSA1K:50 EVH100:12 EVM100:12
+new | vim 5 | ?
+new | kurkure aur lays 1-1 peti | KUR10:120 LAY10:120
+new | red label 250 gm 10 packet | RED250:10
+new | parachute 200 ml 1 dozen, clinic plus 1 box | PCO200:12 CLP1:960
+new | Good morning sir, please send 3 boxes monaco and 2 boxes marie gold | MON10:216 MAR10:144
+new | sabun 1 peti | ?
+new | ghadi 2 peti cancel kar do | -GHD1K
+regular | same order bhej do | repeat
+regular | same order, maggi 4 peti kar dena | repeat MAG70:384
+new | haldiram bhujia 20 pkt | HAL200:20
+new | aashirvaad 10 kg 5 bag | AAT10:15
+new | fortune refined 1 peti | FSO1:12
+new | dettol sabun 24 piece aur colgate bada 12 piece | DET75:24 COL200:12
+new | maggi | ?
+new | wheel 1kg 2 peti\nrin 1 peti\nvim 1 peti | WHL1K:24 RIN10:100 VIM10:96
+new | 2000 rs phonepe kiya hai check kar lo | pay=2000

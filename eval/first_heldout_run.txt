@@ -1,0 +1,28 @@
+
+dev: 40 messages
+  Parchi                           fully right 40/40   lines right 44/44   silent mistakes  0
+  Parchi without order history     fully right 34/40   lines right 37/44   silent mistakes  0
+  Simple closest-name matching     fully right  4/40   lines right 14/44   silent mistakes 31
+
+heldout: 50 messages
+  SILENT  'maggi 280 gm wala 1 peti, 140 gm wala 2 peti'
+      want MAG280:24 MAG140:96
+      got  ok/None MAG280 1.0 case «maggi 280 gm wala 1 peti» {'unread': [('140 gm wala 2 peti', 26, 44)]}
+  asked   'मैगी 70 ग्राम 2 पेटी, पारले जी 10 वाला 3 पेटी'
+      want MAG70:192 PAR10:216
+      got  ok/None MAG70 2.0 case «मैगी 70 ग्राम 2 पेटी»; ask/which None 3.0 case «पारले जी 10 वाला 3 पेटी» {}
+  SILENT  'parachute chota 2 darjan bada 1 darjan'
+      want PCO100:24 PCO200:12
+      got  ok/None PCO100 1.0 dozen «parachute chota 2 darjan bada 1 darjan» {}
+  asked   'maggi ka peti kitne ka hai'
+      want rate
+      got  ask/which None 1 case «maggi ka peti» {}
+  asked   'mariegold 1 ctn, monaco 1 ctn, parle-g 10rs 2 ctn'
+      want MAR10:72 MON10:72 PAR10:144
+      got  ok/None MAR10 1.0 case «mariegold 1 ctn»; ok/None MON10 1.0 case «monaco 1 ctn»; ask/size PAR10 1 case «parle-g 10rs 2 ctn» {}
+  asked   'bhaiya 4 peti maggi 6 peti parle g jaldi bhejo dukan khali hai'
+      want MAG70:384 PAR5:864
+      got  ok/None MAG70 4.0 case «4 peti maggi»; ok/None PAR5 6.0 case «6 peti parle g»; ask/how_many EVH100 None None «khali» {}
+  Parchi                           fully right 44/50   lines right 61/66   silent mistakes  2
+  Parchi without order history     fully right 40/50   lines right 53/66   silent mistakes  2
+  Simple closest-name matching     fully right  9/50   lines right 19/66   silent mistakes 36
